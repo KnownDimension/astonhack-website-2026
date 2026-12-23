@@ -7,7 +7,7 @@ import { Component, AfterViewInit, ElementRef, ViewChild } from '@angular/core';
   styleUrl: './countdown.component.css'
 })
 export class CountdownComponent implements AfterViewInit {
-  targetDate = new Date('2026-02-07T10:00:00'); 
+  targetDate = new Date('2027-02-06T10:00:00'); 
   targetTime = this.targetDate.getTime();
 
   @ViewChild('days', { static: true }) days!: ElementRef;
